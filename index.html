@@ -4,7 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bjørn Stabell</title>
-  <meta name="description" content="Bjørn Stabell - entrepreneur and technologist. Co-founder of App Annie (data.ai), Happylatte, and Exoweb. Building AI products and open-source developer tools.">
+  <meta name="description" content="Bjørn Stabell - entrepreneur and technologist. Building HalloHuman and Hightea, where people and AI agents work together, plus open-source tools for terminals, testing, and git. Co-founder of App Annie (data.ai), Happylatte, and Exoweb; co-creator of XPilot.">
+  <link rel="canonical" href="https://beorn.codes/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://beorn.codes/">
+  <meta property="og:title" content="Bjørn Stabell">
+  <meta property="og:description" content="Entrepreneur and technologist. Building products where people and AI agents work together, and open-source tools for terminals, testing, and git.">
+  <meta property="og:image" content="https://beorn.codes/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@beorn">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -313,7 +323,7 @@
       <h1>Bjørn Stabell</h1>
       <p class="hero-tagline">
         Entrepreneur / Technologist<br>
-        Building AI products and open-source developer tools.
+        Building products where people and AI agents work together, and open-source tools for terminals, testing, and git.
       </p>
     </div>
 
@@ -329,16 +339,23 @@
           Co-founded <a href="https://www.linkedin.com/company/dataai">App Annie / data.ai</a> (app market intelligence),
           <a href="https://www.linkedin.com/company/happylatte">Happylatte</a> (mobile games),
           and <a href="https://www.linkedin.com/company/exoweb">Exoweb</a> (agile dev services, 90 people).
-          Running companies since 2000 across Beijing, Vancouver, and now Palo Alto.
-          Also co-created XPilot, one of the first multiplayer internet action games (1991).
+          Running companies since 2000 across Beijing, Vancouver, and Palo Alto.
+          Co-created <a href="https://www.xpilot.org">XPilot</a>, one of the first multiplayer internet action games, in 1991 &mdash; and helping bring it to the web.
         </p>
         <p>
-          Currently building AI products and open-source infrastructure for the terminal ecosystem:
-          <a href="https://silvery.dev">Silvery</a> (React TUI framework),
-          <a href="https://terminfo.dev">terminfo.dev</a> (terminal compatibility database),
-          <a href="https://termless.dev">Termless</a> (headless terminal testing),
-          <a href="https://beorn.codes/flexily">Flexily</a> (flexbox layout engine),
-          and <a href="https://github.com/beorn/bearly">Tribe</a> (multi-agent coordination for Claude Code).
+          Building <a href="https://hallohuman.com">HalloHuman</a> (primitives to compose agent teams)
+          and <a href="https://hightea.ai">Hightea</a> (agent-native teamwork),
+          plus open-source infrastructure for the terminal &mdash;
+          <a href="https://silvery.dev">Silvery</a>,
+          <a href="https://termless.dev">Termless</a>,
+          <a href="https://terminfo.dev">terminfo.dev</a>,
+          <a href="https://github.com/beorn/vterm">vterm.js</a>,
+          <a href="https://beorn.codes/flexily">Flexily</a> &mdash;
+          and for agent-driven development &mdash;
+          <a href="https://github.com/beorn/tribe">Tribe</a>,
+          <a href="https://github.com/beorn/yrd">yrd</a>,
+          <a href="https://github.com/beorn/git-super">git-super</a>,
+          <a href="https://github.com/beorn/gitomic">gitomic</a>.
         </p>
       </div>
     </div>
@@ -353,14 +370,31 @@
       </div>
 
       <div class="project-list">
-        <div class="category-label">Companies</div>
+        <div class="category-label">Building</div>
 
-        <div class="project-item">
-          <div class="project-name" style="text-decoration: none; color: var(--text);">Incubating</div>
+        <a class="project-item" href="https://hallohuman.com" target="_blank" rel="noopener">
+          <div class="project-name">HalloHuman</div>
           <div class="project-meta">
-            <div class="project-desc">Working on AI-powered personal productivity tools &mdash; intelligent assistants, knowledge management, and local-first sync.</div>
+            <div class="project-desc">Founder. Primitives to compose any agent team &mdash; describe the seats, roles, and working agreement in a repository, then run people and AI agents together on the coding agents you already use.</div>
+            <div class="project-tags">
+              <span class="tag">Agent teams</span>
+              <span class="tag">Open templates</span>
+            </div>
           </div>
-        </div>
+        </a>
+
+        <a class="project-item" href="https://hightea.ai" target="_blank" rel="noopener">
+          <div class="project-name">Hightea</div>
+          <div class="project-meta">
+            <div class="project-desc">Delightful agent-native teamwork. Project rooms where people and agents work side by side, live pages you can point at and ask an agent to change, and bring-your-own agents over MCP, ACP, and AHP.</div>
+            <div class="project-tags">
+              <span class="tag">Workspace</span>
+              <span class="tag">Humans + agents</span>
+            </div>
+          </div>
+        </a>
+
+        <div class="category-label">Companies</div>
 
         <a class="project-item" href="https://www.linkedin.com/company/dataai" target="_blank" rel="noopener">
           <div class="project-name">App Annie<br><span style="font-weight:400;color:var(--text-tertiary);font-size:13px">data.ai</span></div>
@@ -397,12 +431,41 @@
           </div>
         </a>
 
+        <div class="category-label">XPilot</div>
+
+        <a class="project-item" href="https://www.xpilot.org" target="_blank" rel="noopener">
+          <div class="project-name">XPilot<br><span style="font-weight:400;color:var(--text-tertiary);font-size:13px">1991 &rarr;</span></div>
+          <div class="project-meta">
+            <div class="project-desc">One of the first multiplayer internet action games &mdash; dogfighting in space since before the web existed, with servers still flying today. Co-created in 1991 for Unix workstations, and being brought to the web era with browser play, HTTPS server discovery, and WebTransport for classic servers &mdash; without breaking Classic, NG, TNG, or Infinity.</div>
+            <div class="project-tags">
+              <span class="tag">Co-author</span>
+              <span class="tag">C</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Multiplayer</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-item" href="https://play.xpilot.org" target="_blank" rel="noopener" style="padding-left: 40px;">
+          <div class="project-name">Play XPilot</div>
+          <div class="project-meta">
+            <div class="project-desc">XPilot in your browser &mdash; a live server lobby with one-click Join, a native TypeScript client, and the original Linux clients running in the tab.</div>
+          </div>
+        </a>
+
+        <a class="project-item" href="https://github.com/xpilot-org/xpilot-web" target="_blank" rel="noopener" style="padding-left: 40px;">
+          <div class="project-name">XPilot Web</div>
+          <div class="project-meta">
+            <div class="project-desc">The open-source effort behind it: protocol specs, an HTTPS meta server, and a drop-in WebTransport/WebSocket sidecar for unmodified game servers.</div>
+          </div>
+        </a>
+
         <div class="category-label">Open Source &mdash; Terminal Ecosystem</div>
 
         <a class="project-item" href="https://silvery.dev" target="_blank" rel="noopener">
           <div class="project-name">Silvery</div>
           <div class="project-meta">
-            <div class="project-desc">React framework for terminal UIs &mdash; 30+ components, per-node dirty tracking (100x+ faster than Ink), themes, mouse support.</div>
+            <div class="project-desc">React for modern terminal apps &mdash; a rich component library, themes, mouse and focus handling, and cell-level incremental rendering. Drop-in Ink compatibility, many times faster.</div>
             <div class="project-tags">
               <span class="tag">TypeScript</span>
               <span class="tag">React</span>
@@ -411,26 +474,36 @@
           </div>
         </a>
 
+        <a class="project-item" href="https://termless.dev" target="_blank" rel="noopener">
+          <div class="project-name">Termless</div>
+          <div class="project-meta">
+            <div class="project-desc">Headless terminal testing &mdash; like Playwright, but for terminal apps. Run the same tests against many terminal emulator backends, with a CLI and MCP server for AI agents.</div>
+            <div class="project-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Testing</span>
+              <span class="tag">MCP</span>
+            </div>
+          </div>
+        </a>
+
         <a class="project-item" href="https://terminfo.dev" target="_blank" rel="noopener">
           <div class="project-name">terminfo.dev</div>
           <div class="project-meta">
-            <div class="project-desc">The &ldquo;caniuse.com for terminal emulators&rdquo; &mdash; automated compatibility testing for 161 features across 19 terminals. Powered by Termless.</div>
+            <div class="project-desc">Can your terminal do that? Feature support tables for terminal emulators, measured with Termless.</div>
             <div class="project-tags">
-              <span class="tag">VitePress</span>
               <span class="tag">Compatibility</span>
               <span class="tag">Database</span>
             </div>
           </div>
         </a>
 
-        <a class="project-item" href="https://termless.dev" target="_blank" rel="noopener">
-          <div class="project-name">Termless</div>
+        <a class="project-item" href="https://github.com/beorn/vterm" target="_blank" rel="noopener">
+          <div class="project-name">vterm.js</div>
           <div class="project-meta">
-            <div class="project-desc">Headless terminal testing &mdash; like Playwright, but for terminal apps. Write tests once, run against 10 terminal emulator backends with 21+ matchers.</div>
+            <div class="project-desc">Terminal emulators in pure TypeScript &mdash; strict vt100.js and vt220.js, plus vterm.js, which targets every feature on terminfo.dev. Zero dependencies.</div>
             <div class="project-tags">
               <span class="tag">TypeScript</span>
-              <span class="tag">Testing</span>
-              <span class="tag">Terminal</span>
+              <span class="tag">Emulator</span>
             </div>
           </div>
         </a>
@@ -438,7 +511,7 @@
         <a class="project-item" href="https://beorn.codes/flexily" target="_blank" rel="noopener">
           <div class="project-name">Flexily</div>
           <div class="project-meta">
-            <div class="project-desc">Pure JavaScript flexbox layout engine &mdash; Yoga-compatible API, 1.5-5.5x faster, zero WASM. Pretext integration (alpha) for rich text layout.</div>
+            <div class="project-desc">Pure JavaScript flexbox layout engine &mdash; Yoga-compatible API, faster and smaller, no WASM. Pretext integration for proportional text.</div>
             <div class="project-tags">
               <span class="tag">TypeScript</span>
               <span class="tag">Layout</span>
@@ -447,70 +520,74 @@
           </div>
         </a>
 
-        <div class="category-label">AI Tooling</div>
+        <div class="category-label">Open Source &mdash; Agent Tooling</div>
 
-        <a class="project-item" href="https://www.npmjs.com/package/@bearly/tribe" target="_blank" rel="noopener">
+        <a class="project-item" href="https://github.com/beorn/tribe" target="_blank" rel="noopener">
           <div class="project-name">Tribe</div>
           <div class="project-meta">
-            <div class="project-desc">Multi-agent coordination &mdash; cross-session messaging, work tracking, live TUI dashboard, and parallel task orchestration.</div>
+            <div class="project-desc">Cross-session coordination and recall for AI coding agents &mdash; sessions message each other while they work, and search everything they&rsquo;ve done before.</div>
             <div class="project-tags">
               <span class="tag">Claude Code plugin</span>
               <span class="tag">Multi-agent</span>
+              <span class="tag">Recall</span>
             </div>
           </div>
         </a>
 
-        <a class="project-item" href="https://github.com/beorn/bearly/tree/main/plugins/recall" target="_blank" rel="noopener">
-          <div class="project-name">Recall</div>
+        <a class="project-item" href="https://github.com/beorn/bearly" target="_blank" rel="noopener">
+          <div class="project-name">bearly</div>
           <div class="project-meta">
-            <div class="project-desc">Session history search &mdash; FTS5-indexed search across past sessions with LLM synthesis and file recovery.</div>
+            <div class="project-desc">Claude Code plugins &mdash; LLM (multi-model research, second opinions, and consensus), Batch Refactor (rename and migrate across files), and GitHub (notifications as channel messages).</div>
             <div class="project-tags">
-              <span class="tag">Claude Code plugin</span>
-              <span class="tag">Search</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="project-item" href="https://github.com/beorn/bearly/tree/main/plugins/llm" target="_blank" rel="noopener">
-          <div class="project-name">LLM</div>
-          <div class="project-meta">
-            <div class="project-desc">Multi-LLM research &mdash; second opinions, deep research with web search, and multi-model consensus from GPT, Gemini, Grok, and Perplexity.</div>
-            <div class="project-tags">
-              <span class="tag">Claude Code plugin</span>
+              <span class="tag">Claude Code plugins</span>
               <span class="tag">Research</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="project-item" href="https://www.npmjs.com/package/claude-tty-mcp" target="_blank" rel="noopener">
-          <div class="project-name">TTY</div>
-          <div class="project-meta">
-            <div class="project-desc">Headless terminal testing &mdash; spawn PTY sessions, send keystrokes, capture screenshots and text via MCP.</div>
-            <div class="project-tags">
-              <span class="tag">Claude Code plugin</span>
-              <span class="tag">Testing</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="project-item" href="https://www.npmjs.com/package/@bearly/github" target="_blank" rel="noopener">
-          <div class="project-name">GitHub</div>
-          <div class="project-meta">
-            <div class="project-desc">GitHub notifications &mdash; push events, PR activity, workflow failures, and issue changes delivered as channel messages.</div>
-            <div class="project-tags">
-              <span class="tag">Claude Code plugin</span>
-              <span class="tag">GitHub</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="project-item" href="https://github.com/beorn/bearly/tree/main/plugins/batch-refactor" target="_blank" rel="noopener">
-          <div class="project-name">Batch Refactor</div>
-          <div class="project-meta">
-            <div class="project-desc">Batch rename, refactor, and migrate across files &mdash; TypeScript symbols, text updates, terminology migrations, and LLM-powered API migrations.</div>
-            <div class="project-tags">
-              <span class="tag">Claude Code plugin</span>
               <span class="tag">Refactoring</span>
+            </div>
+          </div>
+        </a>
+
+        <div class="category-label">Open Source &mdash; Git for Agent Teams</div>
+
+        <a class="project-item" href="https://github.com/beorn/yrd" target="_blank" rel="noopener">
+          <div class="project-name">yrd</div>
+          <div class="project-meta">
+            <div class="project-desc">A merge queue that lives inside your Git repository &mdash; no server, no database. Built for fast-moving AI agents and for repositories of submodules.</div>
+            <div class="project-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Git</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-item" href="https://github.com/beorn/git-super" target="_blank" rel="noopener">
+          <div class="project-name">git-super</div>
+          <div class="project-meta">
+            <div class="project-desc">Git for repositories with submodules &mdash; diff, status, merge, and worktrees that look inside every submodule instead of stopping at it.</div>
+            <div class="project-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Git</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-item" href="https://github.com/beorn/gitomic" target="_blank" rel="noopener">
+          <div class="project-name">gitomic</div>
+          <div class="project-meta">
+            <div class="project-desc">Atomic, merge-free commits over Git &mdash; many writers, no merges, nothing lost, and nothing of its own left in your tree.</div>
+            <div class="project-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Git</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-item" href="https://github.com/beorn/verify-publishable" target="_blank" rel="noopener">
+          <div class="project-name">verify-publishable</div>
+          <div class="project-meta">
+            <div class="project-desc">A fail-loud release gate &mdash; packs every package a repository would publish, then installs each one into a fresh project before anything ships.</div>
+            <div class="project-tags">
+              <span class="tag">GitHub Action</span>
+              <span class="tag">npm</span>
             </div>
           </div>
         </a>
@@ -520,7 +597,7 @@
         <a class="project-item" href="https://loggily.dev" target="_blank" rel="noopener">
           <div class="project-name">loggily</div>
           <div class="project-meta">
-            <div class="project-desc">One library instead of three &mdash; debug, structured logging, and tracing unified. ~3KB, zero dependencies. Used by Silvery, Termless, and terminfo.dev.</div>
+            <div class="project-desc">One library instead of three &mdash; debug, structured logging, and tracing unified. Tiny, zero dependencies. Used by Silvery, Termless, and terminfo.dev.</div>
             <div class="project-tags">
               <span class="tag">TypeScript</span>
               <span class="tag">Logging</span>
@@ -531,7 +608,7 @@
         <a class="project-item" href="https://mdspec.org" target="_blank" rel="noopener">
           <div class="project-name">mdspec</div>
           <div class="project-meta">
-            <div class="project-desc">Executable markdown testing &mdash; your docs are your tests. Persistent context, pattern matching, snapshots.</div>
+            <div class="project-desc">Executable markdown testing &mdash; your docs are your tests. Persistent shell context, pattern matching, snapshots.</div>
             <div class="project-tags">
               <span class="tag">TypeScript</span>
               <span class="tag">Testing</span>
@@ -542,24 +619,10 @@
         <a class="project-item" href="https://github.com/beorn/vimonkey" target="_blank" rel="noopener">
           <div class="project-name">vimonkey</div>
           <div class="project-meta">
-            <div class="project-desc">Fuzz testing and chaos streams for Vitest &mdash; monkey-patching, random input generation, differential oracles.</div>
+            <div class="project-desc">Fuzz testing and chaos streams for Vitest &mdash; auto-shrinking fuzz cases, random input generation, and composable unreliable-delivery simulators.</div>
             <div class="project-tags">
               <span class="tag">TypeScript</span>
               <span class="tag">Testing</span>
-            </div>
-          </div>
-        </a>
-
-        <div class="category-label">Open Source &mdash; Historical</div>
-
-        <a class="project-item" href="https://en.wikipedia.org/wiki/XPilot" target="_blank" rel="noopener">
-          <div class="project-name">XPilot</div>
-          <div class="project-meta">
-            <div class="project-desc">One of the first multiplayer internet action games &mdash; dogfighting in space since before the web existed.</div>
-            <div class="project-tags">
-              <span class="tag">Co-author</span>
-              <span class="tag">C</span>
-              <span class="tag">1991</span>
             </div>
           </div>
         </a>
@@ -573,6 +636,11 @@
     <div class="container">
       <div class="footer-inner">
         <span class="footer-text">Bjørn Stabell</span>
+        <div class="footer-links">
+          <a href="https://github.com/beorn" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/in/beorn" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://x.com/beorn" target="_blank" rel="noopener">X</a>
+        </div>
       </div>
     </div>
   </footer>
