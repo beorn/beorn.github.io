@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0b0e" media="(prefers-color-scheme: dark)">
   <title>Bjørn Stabell</title>
   <meta name="description" content="Bjørn Stabell - entrepreneur and technologist. Building AI products and open-source developer tools, including HalloHuman and Hightea. Co-founder of App Annie (data.ai), Happylatte, and Exoweb; co-creator of XPilot.">
   <link rel="canonical" href="https://beorn.codes/">
@@ -34,6 +37,23 @@
       --border: #e5e7eb;
       --border-light: #f3f4f6;
       --radius: 12px;
+    }
+
+    /* Dark theme: follows the system setting */
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --accent: #8b95fa;
+        --accent-light: #b4bffd;
+        --accent-bg: rgba(129, 140, 248, 0.1);
+        --accent-border: rgba(129, 140, 248, 0.25);
+        --bg: #0b0b0e;
+        --surface: #15151a;
+        --text: #f4f4f5;
+        --text-secondary: #a1a1aa;
+        --text-tertiary: #80808a;
+        --border: #26262c;
+        --border-light: #1d1d23;
+      }
     }
 
     html { scroll-behavior: smooth; }
