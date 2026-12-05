@@ -227,6 +227,16 @@
       text-decoration-color: var(--accent);
     }
 
+    /* Secondary line under a project name (e.g. "data.ai").
+       inline-block stops the parent's underline from reaching it. */
+    .project-sub {
+      display: inline-block;
+      font-weight: 400;
+      font-size: 13px;
+      color: var(--text-tertiary);
+      text-decoration: none;
+    }
+
     .project-meta {
       display: flex;
       flex-direction: column;
@@ -390,24 +400,17 @@
       </div>
 
       <div class="project-list">
-        <div class="category-label">Building</div>
+        <div class="category-label">Companies</div>
 
         <a class="project-item" href="https://hightea.ai" target="_blank" rel="noopener">
-          <div class="project-name">Hightea<br><span style="font-weight:400;color:var(--text-tertiary);font-size:13px">by Hallohuman</span></div>
+          <div class="project-name">Hallohuman<br><span class="project-sub">Hightea</span></div>
           <div class="project-meta">
-            <div class="project-desc">Founder, Hallohuman. Hightea is delightful agent-native teamwork: project rooms where people and AI agents work side by side in the apps they already use, live pages you can point at and ask an agent to change, and bring-your-own agents over MCP, ACP, and AHP.</div>
-            <div class="project-tags">
-              <span class="tag">Workspace</span>
-              <span class="tag">Humans + agents</span>
-              <span class="tag">MCP</span>
-            </div>
+            <div class="project-desc">Founder. Makers of Hightea, delightful agent-native teamwork: project rooms where people and AI agents work side by side in the apps they already use, live pages you can point at and ask an agent to change, and bring-your-own agents over MCP, ACP, and AHP.</div>
           </div>
         </a>
 
-        <div class="category-label">Companies</div>
-
         <a class="project-item" href="https://www.linkedin.com/company/dataai" target="_blank" rel="noopener">
-          <div class="project-name">App Annie<br><span style="font-weight:400;color:var(--text-tertiary);font-size:13px">data.ai</span></div>
+          <div class="project-name">App Annie<br><span class="project-sub">data.ai</span></div>
           <div class="project-meta">
             <div class="project-desc">Co-founder &amp; Board Director, 2010&ndash;2024. The industry standard for app market intelligence &mdash; used across the Fortune 500 and 1,100+ enterprises worldwide. Incubated inside Exoweb, raised 6 rounds from Sequoia, IDG, IVP, and Greycroft. Grew to 400+ employees. Exit to Sensor Tower in 2024.</div>
           </div>
